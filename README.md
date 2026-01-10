@@ -1,4 +1,4 @@
- ## Hi there 👋, I'm Samprati Mandal
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> ## Hi there 👋, I'm Samprati Mandal
  
 🔭 I’m currently working on Myself
 
@@ -16,4 +16,6 @@
 
 ⚡ Fun fact: I love art and craft
 
-🥷🏽 Programming Languages: Front end development(HTML,CSS,JavaScript,PHP),data analytics with R, Java programing, DBMS, Digital logic design
+🥷🏽 Skills: Front end development(HTML,CSS,JavaScript,PHP),data analytics with R,Data Mining, Java programing, DBMS, Digital logic design, Machine Learning(Basics), Google Colab.
+
+LinkedIn: www.linkedin.com/in/samprati-mandal-930b38395 
