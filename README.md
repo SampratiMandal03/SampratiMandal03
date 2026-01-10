@@ -4,7 +4,7 @@
 
 🌱 I’m currently learning: Backend Development 
 
-👯 I’m looking to collaborate on Front End Development, Deep learning projects
+👯 I’m looking to collaborate on Front End Development, ML, Deep learning projects
 
 🤔 I’m looking for help with Backend Development 
 
