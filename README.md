@@ -1,4 +1,4 @@
-<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> ## Hi there 👋, I'm Samprati Mandal
+## Hi there 👋, I'm Samprati Mandal
  
 🔭 I’m currently working on Myself
 
@@ -12,10 +12,10 @@
 
 📫 How to reach me: sampratimandal03@gmail.com
 
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> www.linkedin.com/in/samprati-mandal-930b38395 
+
 ⭐ Hobbies: Passionate about nature photography 
 
 ⚡ Fun fact: I love art and craft
 
-🥷🏽 Skills: Front end development(HTML,CSS,JavaScript,PHP),data analytics with R,Data Mining, Java programing, DBMS, Digital logic design, Machine Learning(Basics), Google Colab.
-
-LinkedIn: www.linkedin.com/in/samprati-mandal-930b38395 
+🥷🏽 Skills: Front end development(HTML,CSS,JavaScript,PHP),data analytics with R,Data Mining, Java programing, DBMS, Digital logic design, Machine Learning(Basics), Google Colab. 
