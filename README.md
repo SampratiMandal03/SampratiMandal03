@@ -1,4 +1,4 @@
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> ## Hi there 👋, I'm Samprati Mandal
+<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> ## Hi there 👋, I'm Samprati Mandal
  
 🔭 I’m currently working on Myself
 
