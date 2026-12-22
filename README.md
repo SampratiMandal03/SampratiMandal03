@@ -19,7 +19,7 @@
 ⚡ Fun fact: I love art and craft
 
 🥷🏽 Skills: 
-Programming: Python, Java, R, SQL (MySQL) 
+Programming: Python, Java, R, SQL(MySQL) 
 Web Technologies: HTML, CSS, JavaScript 
 AI & Data Science: Machine Learning, Data Analysis, Data Mining, Computer Vision  
 Core Concepts: DSA, Object-Oriented Programming  
