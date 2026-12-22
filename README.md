@@ -12,7 +12,7 @@
 
 📫 How to reach me: Drop a message on my Linkedin 😊
 
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> www.linkedin.com/in/samprati-mandal-930b38395 
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> www.linkedin.com/in/sampratimandal
 
 ⭐ Hobbies: Passionate about nature photography 
 
@@ -20,8 +20,8 @@
 
 🥷🏽 Skills: 
 Programming: Python, Java, R, SQL(MySQL) 
-Web Technologies: HTML, CSS, JavaScript 
 AI & Data Science: Machine Learning, Data Analysis, Data Mining, Computer Vision  
 Core Concepts: DSA, Object-Oriented Programming  
+Web Technologies: HTML, CSS, JavaScript 
 Tools & Platforms: GitHub, VS Code, Power BI, Microsoft Office (Excel, Word, PowerPoint) 
 Soft Skills: Problem Solving, Communication, Teamwork, Adaptability
