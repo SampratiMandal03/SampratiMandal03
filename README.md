@@ -2,15 +2,15 @@
  
 🔭 I’m currently working on Myself
 
-🌱 I’m currently learning: Backend Development 
+🌱 I’m currently learning: GenAI
 
-👯 I’m looking to collaborate on Python Front End Development, ML, Deep learning projects
+👯 I’m looking to collaborate on Python, Front End Development, ML, Deep learning projects
 
 🤔 I’m looking for help with Backend Development 
 
-💬 Ask me about Front-End & Data Analytics & Deep learning projects
+💬 Ask me about Data Analytics & Deep learning, full stack projects
 
-📫 How to reach me: sampratimandal03@gmail.com
+📫 How to reach me: Drop a message on my Linkedin 😊
 
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7f68bbc8-3e24-4c6e-b1fe-b2d316d64af4" /> www.linkedin.com/in/samprati-mandal-930b38395 
 
